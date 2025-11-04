@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Modern Inline Web Practice</title>
+</head>
+<body style="font-family:Segoe UI, sans-serif; margin:0; background-color:#f4f6f8; color:#333; line-height:1.6;">
+
+  <header style="background:linear-gradient(90deg,#0078ff,#00c6ff); color:white; padding:1.5rem; text-align:center;">
+    <h1>🌍 Modern Web Practice Page</h1>
+    <p>Using almost every HTML element in one simple website</p>
+  </header>
+
+  <nav style="background-color:white; display:flex; justify-content:center; gap:2rem; padding:1rem 0; box-shadow:0 2px 5px rgba(0,0,0,0.1);">
+    <a href="#about" style="text-decoration:none; color:#0078ff; font-weight:600;">About</a>
+    <a href="#gallery" style="text-decoration:none; color:#0078ff; font-weight:600;">Gallery</a>
+    <a href="#services" style="text-decoration:none; color:#0078ff; font-weight:600;">Services</a>
+    <a href="#contact" style="text-decoration:none; color:#0078ff; font-weight:600;">Contact</a>
+  </nav>
+
+  <main style="padding:2rem; max-width:900px; margin:auto;">
+    
+    <!-- About Section -->
+    <section id="about" style="text-align:center; margin-bottom:3rem;">
+      <h2>Welcome to Our Modern Webpage</h2>
+      <p>This webpage shows how modern HTML elements work together beautifully.</p>
+      <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f" 
+           alt="Team working" 
+           style="max-width:100%; border-radius:20px; margin-top:1rem;">
+    </section>
+
+    <!-- Gallery Section -->
+    <section id="gallery" style="margin-bottom:3rem;">
+      <h2 style="text-align:center;">Gallery</h2>
+      <div style="display:grid; grid-template-columns:repeat(auto-fit, minmax(250px, 1fr)); gap:1.5rem;">
+        
+        <div style="background:white; border-radius:10px; padding:1rem; box-shadow:0 2px 8px rgba(0,0,0,0.1); text-align:center;">
+          <img src="https://images.unsplash.com/photo-1506765515384-028b60a970df" alt="Nature" style="width:100%; border-radius:8px;">
+          <p>Peaceful Nature</p>
+        </div>
+
+        <div style="background:white; border-radius:10px; padding:1rem; box-shadow:0 2px 8px rgba(0,0,0,0.1); text-align:center;">
+          <img src="https://images.unsplash.com/photo-1519125323398-675f0ddb6308" alt="City lights" style="width:100%; border-radius:8px;">
+          <p>City Lights</p>
+        </div>
+
+        <div style="background:white; border-radius:10px; padding:1rem; box-shadow:0 2px 8px rgba(0,0,0,0.1); text-align:center;">
+          <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085" alt="Programming" style="width:100%; border-radius:8px;">
+          <p>Working on Code</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" style="margin-bottom:3rem;">
+      <h2 style="text-align:center;">Our Services</h2>
+      <ul style="list-style:disc; margin-left:2rem;">
+        <li>Web Design</li>
+        <li>Software Development</li>
+        <li>Digital Marketing</li>
+      </ul>
+
+      <table style="width:100%; border-collapse:collapse; margin-top:1rem;">
+        <tr>
+          <th style="background-color:#0078ff; color:white; padding:0.75rem; border:1px solid #ccc;">Service</th>
+          <th style="background-color:#0078ff; color:white; padding:0.75rem; border:1px solid #ccc;">Duration</th>
+          <th style="background-color:#0078ff; color:white; padding:0.75rem; border:1px solid #ccc;">Price</th>
+        </tr>
+        <tr>
+          <td style="border:1px solid #ccc; padding:0.75rem;">Web Design</td>
+          <td style="border:1px solid #ccc; padding:0.75rem;">2 Weeks</td>
+          <td style="border:1px solid #ccc; padding:0.75rem;">$500</td>
+        </tr>
+        <tr>
+          <td style="border:1px solid #ccc; padding:0.75rem;">App Development</td>
+          <td style="border:1px solid #ccc; padding:0.75rem;">1 Month</td>
+          <td style="border:1px solid #ccc; padding:0.75rem;">$1200</td>
+        </tr>
+        <tr>
+          <td style="border:1px solid #ccc; padding:0.75rem;">SEO Optimization</td>
+          <td style="border:1px solid #ccc; padding:0.75rem;">1 Week</td>
+          <td style="border:1px solid #ccc; padding:0.75rem;">$250</td>
+        </tr>
+      </table>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" style="margin-bottom:3rem;">
+      <h2 style="text-align:center;">Contact Us</h2>
+      <form style="background:white; padding:1rem; border-radius:10px; box-shadow:0 2px 8px rgba(0,0,0,0.1);">
+        <label for="name">Name:</label><br>
+        <input type="text" id="name" placeholder="Your name" required
+               style="width:100%; padding:0.7rem; margin:0.5rem 0; border:1px solid #ccc; border-radius:5px;"><br>
+
+        <label for="email">Email:</label><br>
+        <input type="email" id="email" placeholder="Your email" required
+               style="width:100%; padding:0.7rem; margin:0.5rem 0; border:1px solid #ccc; border-radius:5px;"><br>
+
+        <label for="message">Message:</label><br>
+        <textarea id="message" rows="4" placeholder="Your message..."
+                  style="width:100%; padding:0.7rem; margin:0.5rem 0; border:1px solid #ccc; border-radius:5px;"></textarea><br>
+
+        <label for="service">Service Type:</label><br>
+        <select id="service" style="width:100%; padding:0.7rem; margin:0.5rem 0; border:1px solid #ccc; border-radius:5px;">
+          <option>General Inquiry</option>
+          <option>Project Request</option>
+          <option>Support</option>
+        </select><br>
+
+        <button type="submit" style="background-color:#0078ff; color:white; border:none; padding:0.8rem 1.2rem; border-radius:5px; cursor:pointer;">
+          Send Message
+        </button>
+      </form>
+    </section>
+
+    <!-- Media Section -->
+    <section style="margin-bottom:3rem;">
+      <h2 style="text-align:center;">Embedded Media</h2>
+      <p style="text-align:center;">Here’s a video and an audio sample:</p>
+      
+      <video controls width="100%" 
+             poster="https://images.unsplash.com/photo-1507525428034-b723cf961d3e"
+             style="border-radius:10px;">
+        <source src="https://www.w3schools.com/html/mov_bbb.mp4" type="video/mp4">
+      </video>
+
+      <audio controls style="width:100%; margin-top:1rem;">
+        <source src="https://www.w3schools.com/html/horse.mp3" type="audio/mp3">
+      </audio>
+    </section>
+  </main>
+
+  <footer style="text-align:center; padding:1rem; background-color:#0078ff; color:white;">
+    <p>&copy; 2025 Modern Web Practice | All Rights Reserved</p>
+  </footer>
+
+</body>
+</html>
